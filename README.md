@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
 ![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-orange.svg)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-47C28B.svg)
-![Gemini](https://img.shields.io/badge/Google_Gemini-1.5_Flash-blueviolet.svg)
+![Gemini](https://img.shields.io/badge/Google_Gemini-2.5_Flash-blueviolet.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data_Manipulation-150458.svg)
 
 ## 📌 The Problem
